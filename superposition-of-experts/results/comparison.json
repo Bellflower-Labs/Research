@@ -1,0 +1,326 @@
+{
+  "arms": {
+    "dense": {
+      "evaluated_checkpoint": "/mnt/d/nanochat-experts/wide-results/dense.pt",
+      "evaluated_root": "/mnt/d/nanochat-experts/wide-results",
+      "mean_nll": 3.4308888080262983,
+      "model_quality": "/mnt/d/nanochat-experts/wide-cloud-results/dense/quality-dense-u016512-final.json",
+      "perplexity": 30.904098357152797,
+      "qa_items": 4048,
+      "qa_normalized_accuracy": {
+        "ARC-Challenge": 0.23293515358361774,
+        "ARC-Easy": 0.40025252525252525,
+        "OpenBookQA": 0.26
+      },
+      "selected_checkpoint": {
+        "arm": "dense",
+        "bytes": 1560531035,
+        "load": "torch.load(map_location='cpu', mmap=True, weights_only=False)",
+        "model_tensors": 74,
+        "optimizer_tensors": 222,
+        "path": "/mnt/d/nanochat-experts/wide-results/dense.pt",
+        "replay_cursor": {
+          "historical_step": 2064,
+          "lane": 0
+        },
+        "resumable": true,
+        "rng_tensors": 2,
+        "update": 16512
+      },
+      "text_targets": 49354172,
+      "training_progress": {
+        "arm": "dense",
+        "checkpoint_update": 16512,
+        "complete": true,
+        "config": null,
+        "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+        "microbatch": null,
+        "replay": null,
+        "stopped": null,
+        "update": 16512
+      }
+    },
+    "soe": {
+      "evaluated_checkpoint": "/mnt/d/nanochat-experts/wide-cloud-results/soe/soe.pt",
+      "evaluated_root": "/mnt/d/nanochat-experts/wide-cloud-results/soe",
+      "mean_nll": 3.453494831158847,
+      "model_quality": "/mnt/d/nanochat-experts/wide-cloud-results/soe/quality-soe-u016512-final.json",
+      "perplexity": 31.610673456052993,
+      "qa_items": 4048,
+      "qa_normalized_accuracy": {
+        "ARC-Challenge": 0.22866894197952217,
+        "ARC-Easy": 0.40025252525252525,
+        "OpenBookQA": 0.272
+      },
+      "route_shuffle_nll_percent": 38.04592801293576,
+      "route_unique_documents": 5272,
+      "routes": "/mnt/d/nanochat-experts/wide-cloud-results/soe/routes-u016512.json",
+      "selected_checkpoint": {
+        "arm": "soe",
+        "bytes": 1580606811,
+        "load": "torch.load(map_location='cpu', mmap=True, weights_only=False)",
+        "model_tensors": 98,
+        "optimizer_tensors": 294,
+        "path": "/mnt/d/nanochat-experts/wide-cloud-results/soe/soe.pt",
+        "replay_cursor": {
+          "historical_step": 2064,
+          "lane": 0
+        },
+        "resumable": true,
+        "rng_tensors": 2,
+        "update": 16512
+      },
+      "sparse_changed_choices": 67,
+      "sparse_over_dense_decode_ratio": {
+        "128": 0.6736247437172543,
+        "512": 0.6782538452926011,
+        "1024": 0.6884580808112438
+      },
+      "sparse_qa_items": 4048,
+      "sparse_quality": "/mnt/d/nanochat-experts/wide-cloud-results/soe/quality-soe-u016512-final-sparse.json",
+      "speed": "/mnt/d/nanochat-experts/wide-cloud-results/soe/speed-final.json",
+      "speed_coverage": {
+        "contexts": [
+          128,
+          512,
+          1024
+        ],
+        "documents_per_context": 16,
+        "forced_tokens_per_document": 128,
+        "full_plan_documents_per_context": 16,
+        "full_plan_forced_tokens_per_document": 128,
+        "preflight_is_shortened": false
+      },
+      "speed_device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "text_targets": 49354172
+    },
+    "soe15": {
+      "evaluated_checkpoint": "/mnt/d/nanochat-experts/wide-cloud-results/soe15/soe15.pt",
+      "evaluated_root": "/mnt/d/nanochat-experts/wide-cloud-results/soe15",
+      "mean_nll": 3.475428472790924,
+      "model_quality": "/mnt/d/nanochat-experts/wide-cloud-results/soe15/quality-soe15-u016512-final.json",
+      "perplexity": 32.311670242529964,
+      "qa_items": 4048,
+      "qa_normalized_accuracy": {
+        "ARC-Challenge": 0.23293515358361774,
+        "ARC-Easy": 0.38846801346801346,
+        "OpenBookQA": 0.278
+      },
+      "route_shuffle_nll_percent": 67.91266642912414,
+      "route_unique_documents": 5272,
+      "routes": "/mnt/d/nanochat-experts/wide-cloud-results/soe15/routes-soe15-u016512.json",
+      "selected_checkpoint": {
+        "arm": "soe15",
+        "bytes": 1580613883,
+        "load": "torch.load(map_location='cpu', mmap=True, weights_only=False)",
+        "model_tensors": 98,
+        "optimizer_tensors": 294,
+        "path": "/mnt/d/nanochat-experts/wide-cloud-results/soe15/soe15.pt",
+        "replay_cursor": {
+          "historical_step": 2064,
+          "lane": 0
+        },
+        "resumable": true,
+        "rng_tensors": 2,
+        "update": 16512
+      },
+      "sparse_changed_choices": 75,
+      "sparse_over_dense_decode_ratio": {
+        "128": 0.6213302043293679,
+        "512": 0.6334424712266525,
+        "1024": 0.6478824648659256
+      },
+      "sparse_qa_items": 4048,
+      "sparse_quality": "/mnt/d/nanochat-experts/wide-cloud-results/soe15/quality-soe15-u016512-final-sparse.json",
+      "speed": "/mnt/d/nanochat-experts/wide-cloud-results/soe15/speed-final.json",
+      "speed_coverage": {
+        "contexts": [
+          128,
+          512,
+          1024
+        ],
+        "documents_per_context": 16,
+        "forced_tokens_per_document": 128,
+        "full_plan_documents_per_context": 16,
+        "full_plan_forced_tokens_per_document": 128,
+        "preflight_is_shortened": false
+      },
+      "speed_device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "text_targets": 49354172
+    },
+    "soe35": {
+      "evaluated_checkpoint": "/mnt/d/nanochat-experts/wide-cloud-results/soe35/soe35.pt",
+      "evaluated_root": "/mnt/d/nanochat-experts/wide-cloud-results/soe35",
+      "mean_nll": 3.444629891385693,
+      "model_quality": "/mnt/d/nanochat-experts/wide-cloud-results/soe35/quality-soe35-u016512-final.json",
+      "perplexity": 31.331685173907836,
+      "qa_items": 4048,
+      "qa_normalized_accuracy": {
+        "ARC-Challenge": 0.23293515358361774,
+        "ARC-Easy": 0.3872053872053872,
+        "OpenBookQA": 0.28
+      },
+      "route_shuffle_nll_percent": 21.11809874651745,
+      "route_unique_documents": 5272,
+      "routes": "/mnt/d/nanochat-experts/wide-cloud-results/soe35/routes-soe35-u016512.json",
+      "selected_checkpoint": {
+        "arm": "soe35",
+        "bytes": 1580613883,
+        "load": "torch.load(map_location='cpu', mmap=True, weights_only=False)",
+        "model_tensors": 98,
+        "optimizer_tensors": 294,
+        "path": "/mnt/d/nanochat-experts/wide-cloud-results/soe35/soe35.pt",
+        "replay_cursor": {
+          "historical_step": 2064,
+          "lane": 0
+        },
+        "resumable": true,
+        "rng_tensors": 2,
+        "update": 16512
+      },
+      "sparse_changed_choices": 67,
+      "sparse_over_dense_decode_ratio": {
+        "128": 0.7555538227817038,
+        "512": 0.765216901744136,
+        "1024": 0.7786948282626706
+      },
+      "sparse_qa_items": 4048,
+      "sparse_quality": "/mnt/d/nanochat-experts/wide-cloud-results/soe35/quality-soe35-u016512-final-sparse.json",
+      "speed": "/mnt/d/nanochat-experts/wide-cloud-results/soe35/speed-final.json",
+      "speed_coverage": {
+        "contexts": [
+          128,
+          512,
+          1024
+        ],
+        "documents_per_context": 16,
+        "forced_tokens_per_document": 128,
+        "full_plan_documents_per_context": 16,
+        "full_plan_forced_tokens_per_document": 128,
+        "preflight_is_shortened": false
+      },
+      "speed_device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "text_targets": 49354172
+    },
+    "static25": {
+      "evaluated_checkpoint": "/mnt/d/nanochat-experts/wide-cloud-results/static25/static25.pt",
+      "evaluated_root": "/mnt/d/nanochat-experts/wide-cloud-results/static25",
+      "mean_nll": 3.4504894592595163,
+      "model_quality": "/mnt/d/nanochat-experts/wide-cloud-results/static25/quality-static25-u016512-final.json",
+      "perplexity": 31.51581424133781,
+      "qa_items": 4048,
+      "qa_normalized_accuracy": {
+        "ARC-Challenge": 0.23378839590443687,
+        "ARC-Easy": 0.3998316498316498,
+        "OpenBookQA": 0.282
+      },
+      "route_shuffle_nll_percent": 43.21013405240635,
+      "route_unique_documents": 5272,
+      "routes": "/mnt/d/nanochat-experts/wide-cloud-results/static25/routes-static25-u016512.json",
+      "selected_checkpoint": {
+        "arm": "static25",
+        "bytes": 1568021731,
+        "load": "torch.load(map_location='cpu', mmap=True, weights_only=False)",
+        "model_tensors": 98,
+        "optimizer_tensors": 258,
+        "path": "/mnt/d/nanochat-experts/wide-cloud-results/static25/static25.pt",
+        "replay_cursor": {
+          "historical_step": 2064,
+          "lane": 0
+        },
+        "resumable": true,
+        "rng_tensors": 2,
+        "update": 16512
+      },
+      "sparse_changed_choices": 74,
+      "sparse_over_dense_decode_ratio": {
+        "128": 0.6738491841821234,
+        "512": 0.6817423287385105,
+        "1024": 0.701252045167867
+      },
+      "sparse_qa_items": 4048,
+      "sparse_quality": "/mnt/d/nanochat-experts/wide-cloud-results/static25/quality-static25-u016512-final-sparse.json",
+      "speed": "/mnt/d/nanochat-experts/wide-cloud-results/static25/speed-final.json",
+      "speed_coverage": {
+        "contexts": [
+          128,
+          512,
+          1024
+        ],
+        "documents_per_context": 16,
+        "forced_tokens_per_document": 128,
+        "full_plan_documents_per_context": 16,
+        "full_plan_forced_tokens_per_document": 128,
+        "preflight_is_shortened": false
+      },
+      "speed_device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "text_targets": 49354172
+    }
+  },
+  "baseline_root": "/mnt/d/nanochat-experts/wide-results",
+  "comparisons": {
+    "dense-vs-soe": "/mnt/d/nanochat-experts/wide-cloud-results/comparisons/final/dense-vs-soe.json",
+    "dense-vs-soe15": "/mnt/d/nanochat-experts/wide-cloud-results/comparisons/final/dense-vs-soe15.json",
+    "dense-vs-soe35": "/mnt/d/nanochat-experts/wide-cloud-results/comparisons/final/dense-vs-soe35.json",
+    "dense-vs-static25": "/mnt/d/nanochat-experts/wide-cloud-results/comparisons/final/dense-vs-static25.json",
+    "soe-vs-soe15": "/mnt/d/nanochat-experts/wide-cloud-results/comparisons/final/soe-vs-soe15.json",
+    "soe-vs-soe35": "/mnt/d/nanochat-experts/wide-cloud-results/comparisons/final/soe-vs-soe35.json",
+    "soe-vs-static25": "/mnt/d/nanochat-experts/wide-cloud-results/comparisons/final/soe-vs-static25.json"
+  },
+  "coverage": {
+    "development_comparisons": {
+      "expected": 12,
+      "observed": 12
+    },
+    "development_model_quality": {
+      "expected": 10,
+      "observed": 10
+    },
+    "final_model_quality": {
+      "expected": 5,
+      "observed": 5
+    },
+    "route_shuffle": {
+      "expected": 4,
+      "observed": 4
+    },
+    "separate_sparse_qa": {
+      "expected": 4,
+      "observed": 4
+    },
+    "speed_vs_dense": {
+      "expected": 4,
+      "observed": 4
+    }
+  },
+  "data_root": "/mnt/d/nanochat-experts",
+  "dense_root": "/mnt/d/nanochat-experts/wide-results",
+  "resume_provenance": {
+    "checkpoint_verification": "torch.load with CPU map_location and mmap=True",
+    "cloud_microbatch_note": "local microbatch 4 preserves the same 65,536 targets per update",
+    "cloud_release_confirmation": "wide_lambda status reports zero OWNED instances",
+    "local_microbatch": 4,
+    "mirrored_checkpoint_pattern": "/mnt/d/nanochat-experts/wide-cloud-results/<arm>/<arm>.pt",
+    "replay": "/mnt/d/nanochat-experts/fineweb-followup/base/jan7_d12_replay.npy",
+    "resume_cursor": "historical_step=completed_update//8, lane=completed_update%8",
+    "return_request": "/mnt/d/nanochat-experts/wide-cloud-results/RETURN_LOCAL",
+    "selected_controls": {
+      "dense": {
+        "origin": "baseline",
+        "path": "/mnt/d/nanochat-experts/wide-results/dense.pt",
+        "update": 16512
+      },
+      "soe": {
+        "origin": "cloud",
+        "path": "/mnt/d/nanochat-experts/wide-cloud-results/soe/soe.pt",
+        "update": 16512
+      }
+    },
+    "sequences_per_update": 32,
+    "targets_per_update": 65536,
+    "tokens_per_sequence": 2048
+  },
+  "root": "/mnt/d/nanochat-experts/wide-cloud-results",
+  "schema_version": 1,
+  "status": "complete"
+}

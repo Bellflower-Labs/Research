@@ -1,0 +1,32 @@
+# Model weights & large binary data
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.npy
+*.npz
+*.parquet
+
+# Python & virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Caches & scratch
+.hf-cache/
+.DS_Store
+Thumbs.db
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc

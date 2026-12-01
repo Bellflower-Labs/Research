@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this paper, code, or model weights, please cite them as below."
+type: software
+title: "Superposition of Experts: Training Overlapping Neuron Masks for Faster Decode"
+authors:
+  - family-names: "Bellflower"
+    given-names: "Breeana"
+date-released: "2026-11-30"
+license: "MIT"
+repository-code: "https://github.com/Bellflower-Labs/Research"
+url: "https://github.com/Bellflower-Labs/Research/tree/main/superposition-of-experts"
+keywords:
+  - superposition-of-experts
+  - mixture-of-experts
+  - sparsity
+  - triton
+  - language-models
+  - pytorch

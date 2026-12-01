@@ -1,0 +1,473 @@
+% Verified bibliography for "Superposition of Experts: Training Overlapping Neuron Masks for Faster Decode"
+% Author: Breeana Bellflower
+% Compiled and verified against primary publication records (ACL Anthology, ICLR/OpenReview, NeurIPS, ICML/PMLR, CVPR/CVF, JMLR, ACM DL, Elsevier, arXiv).
+
+% ============================================================================
+% 1. Conventional Sparse MoE and Conditional Computation
+% ============================================================================
+
+@inproceedings{shazeer2017outrageously,
+  author    = {Noam Shazeer and Azalia Mirhoseini and Krzysztof Maziarz and Andy Davis and Quoc Le and Geoffrey Hinton and Jeff Dean},
+  title     = {Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer},
+  booktitle = {5th International Conference on Learning Representations ({ICLR})},
+  year      = {2017},
+  eprint    = {1701.06538},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url       = {https://openreview.net/forum?id=B1ckMDqlg}
+}
+
+@article{fedus2022switch,
+  author  = {William Fedus and Barret Zoph and Noam Shazeer},
+  title   = {{Switch Transformers}: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity},
+  journal = {Journal of Machine Learning Research},
+  year    = {2022},
+  volume  = {23},
+  number  = {120},
+  pages   = {1--39},
+  eprint  = {2101.03961},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url     = {https://jmlr.org/papers/v23/21-0998.html}
+}
+
+@inproceedings{dai2024deepseekmoe,
+  author    = {Damai Dai and Chengqi Deng and Chenggang Zhao and R. X. Xu and Huazuo Gao and Deli Chen and Jiashi Li and Wangding Zeng and Xingkai Yu and Y. Wu and Zhenda Xie and Y. K. Li and Panpan Huang and Fuli Luo and Chong Ruan and Zhifang Sui and Wenfeng Liang},
+  title     = {{DeepSeekMoE}: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models},
+  booktitle = {Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2024},
+  month     = aug,
+  address   = {Bangkok, Thailand},
+  publisher = {Association for Computational Linguistics},
+  pages     = {1280--1297},
+  doi       = {10.18653/v1/2024.acl-long.70},
+  eprint    = {2401.06066},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url       = {https://aclanthology.org/2024.acl-long.70/}
+}
+
+@inproceedings{xue2024openmoe,
+  author    = {Fuzhao Xue and Zian Zheng and Yao Fu and Jinjie Ni and Zangwei Zheng and Wangchunshu Zhou and Yang You},
+  title     = {{OpenMoE}: An Early Effort on Open Mixture-of-Experts Language Models},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning ({ICML})},
+  year      = {2024},
+  volume    = {235},
+  series    = {Proceedings of Machine Learning Research},
+  pages     = {55625--55655},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v235/xue24c.html}
+}
+
+@misc{bengio2013estimating,
+  author        = {Yoshua Bengio and Nicholas L{\'e}onard and Aaron Courville},
+  title         = {Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation},
+  year          = {2013},
+  eprint        = {1308.3432},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/1308.3432}
+}
+
+% ============================================================================
+% 2. Learned Masks, Overlapping Experts, and Dense-to-MoE Conversion
+% ============================================================================
+
+@inproceedings{liu2025masks,
+  author    = {Peiyu Liu and Tianwen Wei and Bo Zhu and Wayne Xin Zhao and Shuicheng Yan},
+  title     = {Masks Can be Learned as an Alternative to Experts},
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2025},
+  month     = jul,
+  address   = {Vienna, Austria},
+  publisher = {Association for Computational Linguistics},
+  pages     = {15800--15811},
+  doi       = {10.18653/v1/2025.acl-long.768},
+  url       = {https://aclanthology.org/2025.acl-long.768/}
+}
+
+@inproceedings{shaier2025comet,
+  author        = {Sagi Shaier and Francisco Pereira and Katharina von der Wense and Lawrence E. Hunter and Matt Jones},
+  title         = {More Experts Than Galaxies: Conditionally-Overlapping Experts with Biologically-Inspired Fixed Routing},
+  booktitle     = {The Thirteenth International Conference on Learning Representations ({ICLR})},
+  year          = {2025},
+  eprint        = {2410.08003},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://openreview.net/forum?id=1qq1QJKM5q}
+}
+
+@inproceedings{zhang2022moefication,
+  author    = {Zhengyan Zhang and Yankai Lin and Zhiyuan Liu and Peng Li and Maosong Sun and Jie Zhou},
+  title     = {{MoEfication}: {Transformer} Feed-forward Layers are Mixtures of Experts},
+  booktitle = {Findings of the Association for Computational Linguistics: {ACL} 2022},
+  year      = {2022},
+  month     = may,
+  address   = {Dublin, Ireland},
+  publisher = {Association for Computational Linguistics},
+  pages     = {877--890},
+  doi       = {10.18653/v1/2022.findings-acl.71},
+  url       = {https://aclanthology.org/2022.findings-acl.71/}
+}
+
+@inproceedings{szatkowski2024d2dmoe,
+  author        = {Filip Szatkowski and Bartosz W{\'o}jcik and Miko{\l}aj Pi{\'o}rczy{\'n}ski and Simone Scardapane},
+  title         = {Exploiting Activation Sparsity with Dense to {Dynamic-k} Mixture-of-Experts Conversion},
+  booktitle     = {Advances in Neural Information Processing Systems ({NeurIPS})},
+  year          = {2024},
+  volume        = {37},
+  pages         = {43245--43273},
+  doi           = {10.52202/079017-1370},
+  eprint        = {2310.04361},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2310.04361}
+}
+
+@inproceedings{berisha2025extraction,
+  author        = {Uranik Berisha and Jens Mehnert and Alexandru Paul Condurache},
+  title         = {Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks},
+  booktitle     = {Proceedings of the {IEEE/CVF} Conference on Computer Vision and Pattern Recognition ({CVPR})},
+  year          = {2025},
+  month         = jun,
+  pages         = {20082--20091},
+  eprint        = {2505.15414},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://openaccess.thecvf.com/content/CVPR2025/html/Berisha_Efficient_Data_Driven_Mixture-of-Expert_Extraction_from_Trained_Networks_CVPR_2025_paper.html}
+}
+
+% ============================================================================
+% 3. Contextual Sparsity, Activation Sparsity, and Sparse-Kernel Systems
+% ============================================================================
+
+@inproceedings{liu2023dejavu,
+  author    = {Zichang Liu and Jue Wang and Tri Dao and Tianyi Zhou and Binhang Yuan and Zhao Song and Anshumali Shrivastava and Ce Zhang and Yuandong Tian and Christopher R{\'e} and Beidi Chen},
+  title     = {{Deja Vu}: Contextual Sparsity for Efficient {LLM}s at Inference Time},
+  booktitle = {Proceedings of the 40th International Conference on Machine Learning ({ICML})},
+  year      = {2023},
+  volume    = {202},
+  series    = {Proceedings of Machine Learning Research},
+  pages     = {22137--22176},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v202/liu23am.html}
+}
+
+@inproceedings{song2024powerinfer,
+  author        = {Yixin Song and Zeyu Mi and Haotong Xie and Haibo Chen},
+  title         = {{PowerInfer}: Fast Large Language Model Serving with a Consumer-grade {GPU}},
+  booktitle     = {Proceedings of the {ACM} {SIGOPS} 30th Symposium on Operating Systems Principles ({SOSP} '24)},
+  year          = {2024},
+  publisher     = {Association for Computing Machinery},
+  address       = {New York, NY, USA},
+  pages         = {590--606},
+  doi           = {10.1145/3694715.3695964},
+  eprint        = {2312.12456},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://doi.org/10.1145/3694715.3695964}
+}
+
+@inproceedings{liu2025teal,
+  author        = {James Liu and Pragaash Ponnusamy and Tianle Cai and Han Guo and Yoon Kim and Ben Athiwaratkun},
+  title         = {Training-Free Activation Sparsity in Large Language Models},
+  booktitle     = {The Thirteenth International Conference on Learning Representations ({ICLR})},
+  year          = {2025},
+  eprint        = {2408.14690},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://openreview.net/forum?id=dGVZwyq5tV}
+}
+
+@inproceedings{haziza2025activation,
+  author        = {Daniel Haziza and Timothy Chou and Dhruv Choudhary and Luca Wehrstedt and Francisco Massa and Jiecao Yu and Geonhwa Jeong and Supriya Rao and Patrick Labatut and Jesse Cai},
+  title         = {Accelerating {Transformer} Inference and Training with {2:4} Activation Sparsity},
+  booktitle     = {{ICLR} 2025 Workshop on Sparsity in {LLM}s ({SLLM})},
+  year          = {2025},
+  eprint        = {2503.16672},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2503.16672}
+}
+
+% ============================================================================
+% 4. Superposition and Mechanistic Interpretability
+% ============================================================================
+
+@article{elhage2022superposition,
+  author  = {Nelson Elhage and Tristan Hume and Catherine Olsson and Nicholas Schiefer and Tom Henighan and Shauna Kravec and Zac Hatfield-Dodds and Robert Lasenby and Dawn Drain and Carol Chen and Roger Grosse and Sam McCandlish and Jared Kaplan and Dario Amodei and Martin Wattenberg and Christopher Olah},
+  title   = {Toy Models of Superposition},
+  journal = {Transformer Circuits Thread},
+  year    = {2022},
+  month   = sep,
+  url     = {https://transformer-circuits.pub/2022/toy_model/index.html}
+}
+
+@misc{chaudhari2025superposition,
+  author        = {Marmik Chaudhari and Jeremi Nuer and Rome Thorstenson},
+  title         = {Sparsity and Superposition in Mixture of Experts},
+  year          = {2025},
+  eprint        = {2510.23671},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2510.23671}
+}
+
+% ============================================================================
+% 5. Foundational Architecture, Optimization, and Systems Infrastructure
+% ============================================================================
+
+@inproceedings{vaswani2017attention,
+  author    = {Ashish Vaswani and Noam Shazeer and Niki Parmar and Jakob Uszkoreit and Llion Jones and Aidan N. Gomez and {\L}ukasz Kaiser and Illia Polosukhin},
+  title     = {Attention Is All You Need},
+  booktitle = {Advances in Neural Information Processing Systems ({NeurIPS})},
+  year      = {2017},
+  volume    = {30},
+  pages     = {5998--6008},
+  eprint    = {1706.03762},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url       = {https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html}
+}
+
+@article{su2024roformer,
+  author        = {Jianlin Su and Murtadha H. M. Ahmed and Yu Lu and Shengfeng Pan and Bo Wen and Yunfeng Liu},
+  title         = {{RoFormer}: Enhanced {Transformer} with Rotary Position Embedding},
+  journal       = {Neurocomputing},
+  year          = {2024},
+  volume        = {568},
+  pages         = {127063},
+  doi           = {10.1016/j.neucom.2023.127063},
+  eprint        = {2104.09864},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://doi.org/10.1016/j.neucom.2023.127063}
+}
+
+@inproceedings{zhang2019rmsnorm,
+  author        = {Biao Zhang and Rico Sennrich},
+  title         = {Root Mean Square Layer Normalization},
+  booktitle     = {Advances in Neural Information Processing Systems ({NeurIPS})},
+  year          = {2019},
+  volume        = {32},
+  pages         = {12360--12371},
+  eprint        = {1910.07467},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://papers.nips.cc/paper/9403-root-mean-square-layer-normalization}
+}
+
+@inproceedings{loshchilov2019adamw,
+  author        = {Ilya Loshchilov and Frank Hutter},
+  title         = {Decoupled Weight Decay Regularization},
+  booktitle     = {7th International Conference on Learning Representations ({ICLR})},
+  year          = {2019},
+  eprint        = {1711.05101},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://openreview.net/forum?id=Bkg6RiCqY7}
+}
+
+@inproceedings{tillet2019triton,
+  author    = {Philippe Tillet and H. T. Kung and David Cox},
+  title     = {{Triton}: An Intermediate Language and Compiler for Tiled Neural Network Computations},
+  booktitle = {Proceedings of the 3rd {ACM} {SIGPLAN} International Workshop on Machine Learning and Programming Languages ({MAPL} '19)},
+  year      = {2019},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  pages     = {10--19},
+  doi       = {10.1145/3315508.3329973},
+  url       = {https://doi.org/10.1145/3315508.3329973}
+}
+
+@misc{triton2025v351,
+  author       = {{Triton Developers}},
+  title        = {{Triton} 3.5.1},
+  howpublished = {GPU kernel compiler software release, tag v3.5.1},
+  year         = {2025},
+  month        = nov,
+  url          = {https://github.com/triton-lang/triton/tree/v3.5.1},
+  note         = {Accessed 2026-11-29}
+}
+
+@inproceedings{ansel2024pytorch2,
+  author    = {Jason Ansel and Edward Yang and Horace He and Natalia Gimelshein and Animesh Jain and Michael Voznesensky and Bin Bao and Peter Bell and David Berard and Evgeni Burovski and Geeta Chauhan and Anjali Chourdia and Will Constable and Alban Desmaison and Zachary DeVito and Elias Ellison and Will Feng and Jiong Gong and Michael Gschwind and Brian Hirsh and Sherlock Huang and Kshiteej Kalambarkar and Laurent Kirsch and Michael Lazos and Mario Lezcano and Yanbo Liang and Jason Liang and Yinghai Lu and C. K. Luk and Bert Maher and Yunjie Pan and Christian Puhrsch and Matthias Reso and Mark Saroufim and Marcos Yukio Siraichi and Helen Suk and Shunting Zhang and Michael Suo and Phil Tillet and Xu Zhao and Eikan Wang and Keren Zhou and Richard Zou and Xiaodong Wang and Ajit Mathews and William Wen and Gregory Chanan and Peng Wu and Soumith Chintala},
+  title     = {{PyTorch} 2: Faster Machine Learning Through Dynamic {Python} Bytecode Transformation and Graph Compilation},
+  booktitle = {Proceedings of the 29th {ACM} International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2 ({ASPLOS} '24)},
+  year      = {2024},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  pages     = {929--947},
+  doi       = {10.1145/3620665.3640366},
+  url       = {https://doi.org/10.1145/3620665.3640366}
+}
+
+@misc{dao2023flashdecoding,
+  author       = {Tri Dao and Daniel Haziza and Francisco Massa and Grigory Sizov},
+  title        = {{Flash-Decoding} for Long-Context Inference},
+  howpublished = {PyTorch Blog},
+  year         = {2023},
+  month        = oct,
+  url          = {https://pytorch.org/blog/flash-decoding/}
+}
+
+@inproceedings{kwon2023vllm,
+  author        = {Woosuk Kwon and Zhuohan Li and Siyuan Zhuang and Ying Sheng and Lianmin Zheng and Cody Hao Yu and Joseph E. Gonzalez and Hao Zhang and Ion Stoica},
+  title         = {Efficient Memory Management for Large Language Model Serving with {PagedAttention}},
+  booktitle     = {Proceedings of the 29th Symposium on Operating Systems Principles ({SOSP} '23)},
+  year          = {2023},
+  publisher     = {Association for Computing Machinery},
+  address       = {New York, NY, USA},
+  pages         = {611--626},
+  doi           = {10.1145/3600006.3613165},
+  eprint        = {2309.06180},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://doi.org/10.1145/3600006.3613165}
+}
+
+% ============================================================================
+% 6. Datasets, Benchmarks, Code/Model Snapshots, and Methodology
+% ============================================================================
+
+@inproceedings{penedo2024fineweb,
+  author        = {Guilherme Penedo and Hynek Kydl{\'\i}{\v{c}}ek and {Ben Allal}, Loubna and Anton Lozhkov and Margaret Mitchell and Colin Raffel and Leandro von Werra and Thomas Wolf},
+  title         = {The {FineWeb} Datasets: Decanting the Web for the Finest Text Data at Scale},
+  booktitle     = {Advances in Neural Information Processing Systems ({NeurIPS}), Datasets and Benchmarks Track},
+  year          = {2024},
+  volume        = {37},
+  pages         = {30811--30849},
+  doi           = {10.52202/079017-0970},
+  eprint        = {2406.17557},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://openreview.net/forum?id=n6SCkn2QaG}
+}
+
+@inproceedings{li2024dclm,
+  author        = {Jeffrey Li and Alex Fang and Georgios Smyrnis and Maor Ivgi and Matt Jordan and Samir Gadre and Hritik Bansal and Etash Guha and Sedrick Keh and Kushal Arora and Saurabh Garg and Rui Xin and Niklas Muennighoff and Reinhard Heckel and Jean Mercat and Mayee Chen and Suchin Gururangan and Mitchell Wortsman and Alon Albalak and Yonatan Bitton and Marianna Nezhurina and Amro Abbas and Cheng-Yu Hsieh and Dhruba Ghosh and Josh Gardner and Maciej Kilian and Hanlin Zhang and Rulin Shao and Sarah Pratt and Sunny Sanyal and Gabriel Ilharco and Giannis Daras and Kalyani Marathe and Aaron Gokaslan and Jieyu Zhang and Khyathi Chandu and Thao Nguyen and Igor Vasiljevic and Sham Kakade and Shuran Song and Sujay Sanghavi and Fartash Faghri and Sewoong Oh and Luke Zettlemoyer and Kyle Lo and Alaaeldin El-Nouby and Hadi Pouransari and Alexander Toshev and Stephanie Wang and Dirk Groeneveld and Luca Soldaini and Pang Wei Koh and Jenia Jitsev and Thomas Kollar and Alexandros G. Dimakis and Yair Carmon and Achal Dave and Ludwig Schmidt and Vaishaal Shankar},
+  title         = {{DataComp-LM}: In Search of the Next Generation of Training Sets for Language Models},
+  booktitle     = {Advances in Neural Information Processing Systems ({NeurIPS}), Datasets and Benchmarks Track},
+  year          = {2024},
+  volume        = {37},
+  pages         = {14200--14282},
+  doi           = {10.52202/079017-0455},
+  eprint        = {2406.11794},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://proceedings.neurips.cc/paper_files/paper/2024/hash/19e4ea30dded58259665db375885e412-Abstract-Datasets_and_Benchmarks_Track.html}
+}
+
+@misc{clark2018arc,
+  author        = {Peter Clark and Isaac Cowhey and Oren Etzioni and Tushar Khot and Ashish Sabharwal and Carissa Schoenick and Oyvind Tafjord},
+  title         = {Think You Have Solved Question Answering? Try {ARC}, the {AI2} Reasoning Challenge},
+  year          = {2018},
+  eprint        = {1803.05457},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/1803.05457}
+}
+
+@inproceedings{mihaylov2018openbookqa,
+  author    = {Todor Mihaylov and Peter Clark and Tushar Khot and Ashish Sabharwal},
+  title     = {Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering},
+  booktitle = {Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing ({EMNLP})},
+  year      = {2018},
+  month     = oct # "--" # nov,
+  address   = {Brussels, Belgium},
+  publisher = {Association for Computational Linguistics},
+  pages     = {2381--2391},
+  doi       = {10.18653/v1/D18-1260},
+  url       = {https://aclanthology.org/D18-1260/}
+}
+
+@inproceedings{zellers2019hellaswag,
+  author    = {Rowan Zellers and Ari Holtzman and Yonatan Bisk and Ali Farhadi and Yejin Choi},
+  title     = {{HellaSwag}: Can a Machine Really Finish Your Sentence?},
+  booktitle = {Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics ({ACL})},
+  year      = {2019},
+  month     = jul,
+  address   = {Florence, Italy},
+  publisher = {Association for Computational Linguistics},
+  pages     = {4791--4800},
+  doi       = {10.18653/v1/P19-1472},
+  url       = {https://aclanthology.org/P19-1472/}
+}
+
+@inproceedings{guha2025openthoughts,
+  author        = {Etash Guha and Ryan Marten and Sedrick Keh and Negin Raoof and Georgios Smyrnis and Hritik Bansal and Marianna Nezhurina and Jean Mercat and Trung Vu and Zayne Sprague and Ashima Suvarna and Benjamin Feuer and Liangyu Chen and Zaid Khan and Eric Frankel and Sachin Grover and Caroline Choi and Niklas Muennighoff and Shiye Su and Wanjia Zhao and John Yang and Shreyas Pimpalgaonkar and Kartik Sharma and Charlie Cheng-Jie Ji and Yichuan Deng and Sarah Pratt and Vivek Ramanujan and Jon Saad-Falcon and Jeffrey Li and Achal Dave and Alon Albalak and Kushal Arora and Blake Wulfe and Chinmay Hegde and Greg Durrett and Sewoong Oh and Mohit Bansal and Saadia Gabriel and Aditya Grover and Kai-Wei Chang and Vaishaal Shankar and Aaron Gokaslan and Mike A. Merrill and Tatsunori Hashimoto and Yejin Choi and Jenia Jitsev and Reinhard Heckel and Maheswaran Sathiamoorthy and Alexandros G. Dimakis and Ludwig Schmidt},
+  title         = {{OpenThoughts}: Data Recipes for Reasoning Models},
+  booktitle     = {{NeurIPS} 2025 Workshop on Foundations of Reasoning in Language Models ({FoRLM})},
+  year          = {2025},
+  eprint        = {2506.04178},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2506.04178}
+}
+
+@misc{karpathy2026nanochat,
+  author       = {Andrej Karpathy},
+  title        = {{nanochat} January Miniseries Training Recipe},
+  howpublished = {GitHub code revision ccf4b7f},
+  year         = {2026},
+  url          = {https://github.com/karpathy/nanochat/tree/ccf4b7f9bf91a250aa398a0cecab270bcea56050},
+  note         = {Accessed 2026-11-29}
+}
+
+@misc{karpathy2025finewebedu,
+  author       = {Andrej Karpathy},
+  title        = {Shuffled {FineWeb-Edu} {100B} Dataset},
+  howpublished = {Hugging Face dataset snapshot, revision 4c8f30d},
+  year         = {2025},
+  url          = {https://huggingface.co/datasets/karpathy/fineweb-edu-100b-shuffle/tree/4c8f30d6756da75362432a4d5569e1b229263b71},
+  note         = {Used to reconstruct the 1.082B-target replay; accessed 2026-11-29}
+}
+
+@misc{ifm2026k2horizon,
+  author       = {{Institute of Foundation Models (IFM), MBZUAI}},
+  title        = {{K2-Horizon-3.7B} Released Model},
+  howpublished = {Hugging Face model snapshot, revision 364e884},
+  year         = {2026},
+  month        = sep,
+  url          = {https://huggingface.co/IFM/K2-Horizon-3.7B/tree/364e884e27fad049a325b9246902a28d25f2da11},
+  note         = {Frozen retrofit checkpoint; accessed 2026-11-29}
+}
+
+@misc{openthoughts2025dataset,
+  author       = {{OpenThoughts}},
+  title        = {{OpenThoughts-114k}},
+  howpublished = {Hugging Face dataset snapshot, revision bd093c3},
+  year         = {2025},
+  url          = {https://huggingface.co/datasets/open-thoughts/OpenThoughts-114k/tree/bd093c3994fd54d2390985b66988ddf282a55eb6},
+  note         = {Frozen retrofit fitting corpus; accessed 2026-11-29}
+}
+
+@misc{allenai2018arcsnapshot,
+  author       = {{Allen Institute for AI}},
+  title        = {{AI2} Reasoning Challenge ({ARC}) Dataset Snapshot},
+  howpublished = {Hugging Face dataset snapshot, revision 210d026},
+  year         = {2018},
+  url          = {https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453},
+  note         = {ARC-Easy and ARC-Challenge test splits; accessed 2026-11-29}
+}
+
+@misc{allenai2018openbookqasnapshot,
+  author       = {{Allen Institute for AI}},
+  title        = {{OpenBookQA} Dataset Snapshot},
+  howpublished = {Hugging Face dataset snapshot, revision 388097e},
+  year         = {2018},
+  url          = {https://huggingface.co/datasets/allenai/openbookqa/tree/388097ea7776314e93a529163e0fea805b8a6454},
+  note         = {Official main test split; accessed 2026-11-29}
+}
+
+@misc{kassis2026scientific,
+  author        = {Timothy Kassis and Vinayak Agarwal and Yuhuan He and Darshil Patel and Aubrey M. Brueckner},
+  title         = {Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents},
+  year          = {2026},
+  month         = sep,
+  eprint        = {2609.00065},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2609.00065},
+  url           = {https://arxiv.org/abs/2609.00065}
+}

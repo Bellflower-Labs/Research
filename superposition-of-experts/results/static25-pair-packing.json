@@ -1,0 +1,77 @@
+{
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "checkpoint": "static25 update 16512",
+  "context": 512,
+  "indexed_mlp_ms_for_12_layers_excluding_router": 0.2619320373535156,
+  "packed_mlp_ms_for_12_layers_excluding_router": 0.33470260620117187,
+  "router_ms_for_12_layers": 0.0411412467956543,
+  "packed_plus_router_ms": 0.37584385299682616,
+  "indexed_plus_router_ms": 0.3030732841491699,
+  "pair_contiguous_speedup": 0.8063808460151382,
+  "all_120_pairs_bytes": 10567901184,
+  "top_8_pairs_per_layer_bytes": 704444416,
+  "top_8_pair_coverage_by_layer": [
+    0.256980346174023,
+    0.5122172229057274,
+    0.5056323868713507,
+    0.45611927963344956,
+    0.6075474471550081,
+    0.7317160696547822,
+    0.6485786946121751,
+    0.7569490353452385,
+    0.6542131438734458,
+    0.6359113082339231,
+    0.5944565208831979,
+    0.5737296896778135
+  ],
+  "parity": [
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "argmax_disagreements": 0
+    }
+  ]
+}

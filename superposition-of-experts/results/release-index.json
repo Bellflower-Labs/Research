@@ -1,0 +1,35 @@
+{
+  "release_format": "bellflower-soe-v1",
+  "models": [
+    {
+      "arm": "dense",
+      "path": "dense",
+      "model_bytes": 260079328,
+      "verified": true
+    },
+    {
+      "arm": "soe15",
+      "path": "learned15",
+      "model_bytes": 260671400,
+      "verified": true
+    },
+    {
+      "arm": "soe",
+      "path": "learned25",
+      "model_bytes": 260671392,
+      "verified": true
+    },
+    {
+      "arm": "soe35",
+      "path": "learned35",
+      "model_bytes": 260671400,
+      "verified": true
+    },
+    {
+      "arm": "static25",
+      "path": "static25",
+      "model_bytes": 260671400,
+      "verified": true
+    }
+  ]
+}
