@@ -30,8 +30,8 @@ from nanochat.wide_model import (
 )
 
 
-REPLAY = Path("/mnt/d/nanochat-experts/fineweb-followup/base/jan7_d12_replay.npy")
-DEFAULT_ROOT = Path("/mnt/d/nanochat-experts/wide-results")
+REPLAY = Path("data/jan7_d12_replay.npy")
+DEFAULT_ROOT = Path("results")
 MAX_UPDATES = 16512
 HISTORICAL_STEPS = 2064
 LANES = 8
@@ -439,7 +439,7 @@ def verify_cuda(arm, replay_path=REPLAY, microbatch=MICROBATCH):
     first = production_update(model, optimizer, replay, 7, device, microbatch)
     if (first["historical_step"], first["lane"]) != (0, 7):
         raise AssertionError(first)
-    with tempfile.TemporaryDirectory(prefix="wide-verify-", dir="/mnt/d/nanochat-experts") as directory:
+    with tempfile.TemporaryDirectory(prefix="wide-verify-") as directory:
         checkpoint = Path(directory) / f"{arm}.pt"
         checkpoint_model_digest = _model_digest(model)
         checkpoint_optimizer_digest = _tree_digest(optimizer.state_dict())

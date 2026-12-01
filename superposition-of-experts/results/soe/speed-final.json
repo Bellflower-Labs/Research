@@ -9,8 +9,8 @@
   "checkpoints": {
     "source": "trained_checkpoints",
     "arm": "soe",
-    "dense_checkpoint": "/mnt/d/nanochat-experts/wide-cloud-results/dense/dense.pt",
-    "routed_checkpoint": "/mnt/d/nanochat-experts/wide-cloud-results/soe/soe.pt",
+    "dense_checkpoint": "wide-cloud-results/dense/dense.pt",
+    "routed_checkpoint": "wide-cloud-results/soe/soe.pt",
     "dense_update": 16512,
     "routed_update": 16512
   },
@@ -27,8 +27,8 @@
     "preflight_is_shortened": false
   },
   "data": {
-    "parquet": "/mnt/d/nanochat-experts/fineweb-followup/base/base_data/shard_00239.parquet",
-    "tokenizer": "/mnt/d/nanochat-experts/fineweb-followup/base/tokenizer/tokenizer.pkl",
+    "parquet": "fineweb-followup/base/base_data/shard_00239.parquet",
+    "tokenizer": "fineweb-followup/base/tokenizer/tokenizer.pkl",
     "split": "first eight SHA-256 bytes as big-endian integer modulo 10 equals zero",
     "duplicates": "first occurrence retained and exact copies excluded",
     "rows_scanned": 542,
@@ -525,8 +525,8 @@
   "checkpoint_path_provenance": {
     "source": "trained_checkpoints",
     "arm": "soe",
-    "dense_checkpoint": "/mnt/d/nanochat-experts/wide-results/dense.pt",
-    "routed_checkpoint": "/mnt/d/nanochat-experts/inference-results/trained-attention-trial/soe.pt",
+    "dense_checkpoint": "wide-results/dense.pt",
+    "routed_checkpoint": "inference-results/trained-attention-trial/soe.pt",
     "dense_update": 16512,
     "routed_update": 16512
   }

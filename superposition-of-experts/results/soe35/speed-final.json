@@ -1,0 +1,525 @@
+{
+  "status": "complete",
+  "mode": "final",
+  "arm": "soe35",
+  "started_unix": 1796010980.39272,
+  "elapsed_seconds": 61.93056869506836,
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "torch_version": "2.9.1+cu128",
+  "checkpoints": {
+    "source": "trained_checkpoints",
+    "arm": "soe35",
+    "dense_checkpoint": "wide-cloud-results/dense/dense.pt",
+    "routed_checkpoint": "wide-cloud-results/soe35/soe35.pt",
+    "dense_update": 16512,
+    "routed_update": 16512
+  },
+  "coverage": {
+    "contexts": [
+      128,
+      512,
+      1024
+    ],
+    "documents_per_context": 16,
+    "forced_tokens_per_document": 128,
+    "full_plan_documents_per_context": 16,
+    "full_plan_forced_tokens_per_document": 128,
+    "preflight_is_shortened": false
+  },
+  "data": {
+    "parquet": "fineweb-followup/base/base_data/shard_00239.parquet",
+    "tokenizer": "fineweb-followup/base/tokenizer/tokenizer.pkl",
+    "split": "first eight SHA-256 bytes as big-endian integer modulo 10 equals zero",
+    "duplicates": "first occurrence retained and exact copies excluded",
+    "rows_scanned": 542,
+    "distinct_texts_scanned": 542,
+    "development_texts_scanned": 58,
+    "selected_per_context": 16,
+    "decode_tokens": 128
+  },
+  "sparse_storage": {
+    "expert_width": 2867,
+    "density": 0.35,
+    "static_masks": false,
+    "maximum_union_width": 5734,
+    "packed_index_bytes": 16519680,
+    "packed_index_dtype": "int16",
+    "padding_width": 5736,
+    "projection_weight_instances": 1,
+    "extra_packed_weight_copies": 0,
+    "down_weight_layout": "one contiguous BF16 [8192,512] tensor per layer",
+    "conversion": "original [512,8192] is replaced; transpose has a transient one-layer allocation",
+    "padding_work": "the per-arm Triton grid masks padding and does not load padded projection weights",
+    "prefill_backend": "dense-masked for both multi-token timed and graded expert prefills",
+    "decode_backend": "Triton active-row and active-column sparse kernel"
+  },
+  "parity": {
+    "native_wide_model_vs_dense_masked_decoder": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "argmax_disagreements": 0,
+      "positions": 24,
+      "route_disagreements": 0
+    },
+    "dense_masked_vs_exact_sparse_full": {
+      "max_abs": 0.9853515625,
+      "mean_abs": 0.030399244278669357,
+      "argmax_disagreements": 1,
+      "positions": 24
+    },
+    "dense_masked_vs_exact_sparse_layer_outputs": [
+      {
+        "max_abs": 0.03125,
+        "mean_abs": 0.0003723527188412845,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.03125,
+        "mean_abs": 0.0009852645453065634,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.03125,
+        "mean_abs": 0.0015990696847438812,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.03125,
+        "mean_abs": 0.002071790397167206,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.03125,
+        "mean_abs": 0.002700354903936386,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.125,
+        "mean_abs": 0.003759761806577444,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.125,
+        "mean_abs": 0.004811267368495464,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.25,
+        "mean_abs": 0.005874191876500845,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.5078125,
+        "mean_abs": 0.012290066108107567,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.611328125,
+        "mean_abs": 0.014868940226733685,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.62890625,
+        "mean_abs": 0.019105589017271996,
+        "argmax_disagreements": 1,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.96875,
+        "mean_abs": 0.027441006153821945,
+        "argmax_disagreements": 1,
+        "positions": 24
+      }
+    ],
+    "same_input_same_pair_layer_mlp": [
+      {
+        "max_abs": 0.015625,
+        "mean_abs": 0.00036892888601869345,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.00390625,
+        "mean_abs": 0.00012994457210879773,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.00390625,
+        "mean_abs": 0.00015457958215847611,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.015625,
+        "mean_abs": 0.00018734557670541108,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.015625,
+        "mean_abs": 0.0002345975226489827,
+        "argmax_disagreements": 1,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.0625,
+        "mean_abs": 0.00036930612986907363,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.015625,
+        "mean_abs": 0.0003354248474352062,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.0078125,
+        "mean_abs": 0.00036324289976619184,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.0078125,
+        "mean_abs": 0.0004162787809036672,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.0078125,
+        "mean_abs": 0.0005651069805026054,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.015625,
+        "mean_abs": 0.0007752996752969921,
+        "argmax_disagreements": 0,
+        "positions": 24
+      },
+      {
+        "max_abs": 0.0625,
+        "mean_abs": 0.001159448642283678,
+        "argmax_disagreements": 0,
+        "positions": 24
+      }
+    ],
+    "dense_masked_vs_deployment_prefill": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "argmax_disagreements": 0,
+      "positions": 1
+    },
+    "dense_masked_vs_exact_sparse_cached": {
+      "max_abs": 1.28125,
+      "mean_abs": 0.03438635915517807,
+      "argmax_disagreements": 0,
+      "positions": 8
+    },
+    "deployment_sparse_cached_vs_exact_sparse_full": {
+      "max_abs": 0.15625,
+      "mean_abs": 0.01891183853149414,
+      "argmax_disagreements": 0,
+      "positions": 8
+    },
+    "padded_cuda_graph_vs_exact_sparse_cached": {
+      "max_abs": 1.28125,
+      "mean_abs": 0.03478546813130379,
+      "argmax_disagreements": 0,
+      "positions": 8
+    },
+    "route_differences": {
+      "per_layer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "total": 1,
+      "changed_route_second_vs_third_margin_min": 0.004527568817138672,
+      "changed_route_second_vs_third_margin_max": 0.004527568817138672
+    },
+    "fused_router_vs_torch_reference": {
+      "per_layer_pair_disagreements": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total_pair_disagreements": 0,
+      "reference_second_vs_third_margin_min": null,
+      "reference_second_vs_third_margin_max": null
+    },
+    "routing_activity": [
+      {
+        "layer": 0,
+        "eligible_width_mean": 4775.5,
+        "eligible_width_min": 4714,
+        "eligible_width_max": 4919,
+        "post_relu_nonzero_mean": 866.9166870117188,
+        "post_relu_nonzero_min": 180,
+        "post_relu_nonzero_max": 1663
+      },
+      {
+        "layer": 1,
+        "eligible_width_mean": 4683.70849609375,
+        "eligible_width_min": 4631,
+        "eligible_width_max": 4724,
+        "post_relu_nonzero_mean": 52.708335876464844,
+        "post_relu_nonzero_min": 2,
+        "post_relu_nonzero_max": 214
+      },
+      {
+        "layer": 2,
+        "eligible_width_mean": 4713.375,
+        "eligible_width_min": 4662,
+        "eligible_width_max": 4774,
+        "post_relu_nonzero_mean": 78.79167175292969,
+        "post_relu_nonzero_min": 18,
+        "post_relu_nonzero_max": 174
+      },
+      {
+        "layer": 3,
+        "eligible_width_mean": 4705.70849609375,
+        "eligible_width_min": 4665,
+        "eligible_width_max": 4768,
+        "post_relu_nonzero_mean": 92.66667175292969,
+        "post_relu_nonzero_min": 13,
+        "post_relu_nonzero_max": 169
+      },
+      {
+        "layer": 4,
+        "eligible_width_mean": 4741.0,
+        "eligible_width_min": 4671,
+        "eligible_width_max": 4800,
+        "post_relu_nonzero_mean": 117.75,
+        "post_relu_nonzero_min": 32,
+        "post_relu_nonzero_max": 354
+      },
+      {
+        "layer": 5,
+        "eligible_width_mean": 4730.20849609375,
+        "eligible_width_min": 4679,
+        "eligible_width_max": 4761,
+        "post_relu_nonzero_mean": 179.125,
+        "post_relu_nonzero_min": 80,
+        "post_relu_nonzero_max": 414
+      },
+      {
+        "layer": 6,
+        "eligible_width_mean": 4727.5,
+        "eligible_width_min": 4676,
+        "eligible_width_max": 4789,
+        "post_relu_nonzero_mean": 269.75,
+        "post_relu_nonzero_min": 111,
+        "post_relu_nonzero_max": 699
+      },
+      {
+        "layer": 7,
+        "eligible_width_mean": 4701.70849609375,
+        "eligible_width_min": 4639,
+        "eligible_width_max": 4773,
+        "post_relu_nonzero_mean": 277.125,
+        "post_relu_nonzero_min": 154,
+        "post_relu_nonzero_max": 691
+      },
+      {
+        "layer": 8,
+        "eligible_width_mean": 4726.83349609375,
+        "eligible_width_min": 4607,
+        "eligible_width_max": 4796,
+        "post_relu_nonzero_mean": 341.16668701171875,
+        "post_relu_nonzero_min": 201,
+        "post_relu_nonzero_max": 640
+      },
+      {
+        "layer": 9,
+        "eligible_width_mean": 4730.6669921875,
+        "eligible_width_min": 4672,
+        "eligible_width_max": 4794,
+        "post_relu_nonzero_mean": 415.375,
+        "post_relu_nonzero_min": 262,
+        "post_relu_nonzero_max": 769
+      },
+      {
+        "layer": 10,
+        "eligible_width_mean": 4639.75,
+        "eligible_width_min": 4444,
+        "eligible_width_max": 4805,
+        "post_relu_nonzero_mean": 564.4166870117188,
+        "post_relu_nonzero_min": 348,
+        "post_relu_nonzero_max": 1183
+      },
+      {
+        "layer": 11,
+        "eligible_width_mean": 4649.6669921875,
+        "eligible_width_min": 4514,
+        "eligible_width_max": 4764,
+        "post_relu_nonzero_mean": 878.25,
+        "post_relu_nonzero_min": 611,
+        "post_relu_nonzero_max": 1703
+      }
+    ],
+    "continuation_log_likelihood": {
+      "dense_masked": -35.799561858177185,
+      "exact_sparse": -35.6665064394474,
+      "absolute_difference": 0.1330554187297821
+    },
+    "cuda_graph_full_setup_ms": 45.72284800815396,
+    "cuda_graph_capture_only_ms": 12.916314008180052
+  },
+  "timing": {
+    "contexts": {
+      "128": {
+        "documents": 16,
+        "forced_decode_tokens": 128,
+        "alternating_repeats_per_document": 2,
+        "mlp_profile_tokens_per_document": 1,
+        "dense": {
+          "prefill_ms_mean": 7.414667993783951,
+          "prefill_ms_median": 7.315423846244812,
+          "decode_ms_per_token_mean": 0.9749311860650778,
+          "decode_ms_per_token_median": 0.9731259793043137,
+          "warm_generation_equivalent_ms": 131.23092862404883,
+          "twelve_mlps_ms_per_token_mean": 0.6110380031168461,
+          "twelve_mlps_metric_status": "valid CUDA graph replay"
+        },
+        "sparse": {
+          "prefill_ms_mean": 9.57120294868946,
+          "prefill_ms_median": 9.289503812789917,
+          "decode_ms_per_token_mean": 0.7366106770932674,
+          "decode_ms_per_token_median": 0.7357358038425446,
+          "warm_generation_equivalent_ms": 103.12075893953443,
+          "twelve_mlps_ms_per_token_mean": 0.37440200336277485,
+          "twelve_mlps_metric_status": "valid CUDA graph replay including FP32 routing and packed-index selection"
+        },
+        "sparse_over_dense_decode_ratio_mean": 0.7555538227817038,
+        "sparse_over_dense_decode_ratio_upper_one_sided_95": 0.7559757548334755,
+        "cold_generation_equivalent_ms": {
+          "dense": 159.32525864080526,
+          "sparse": 127.1593849370256
+        },
+        "requests_to_amortize_extra_sparse_graph_setup": 1,
+        "cuda_graph": {
+          "dense_full_setup_ms": 28.09433001675643,
+          "sparse_full_setup_ms": 24.03862599749118,
+          "dense_capture_only_ms": 8.698808989720419,
+          "sparse_capture_only_ms": 6.994208000833169,
+          "dense_session_allocated_bytes": 604942336,
+          "both_sessions_allocated_bytes": 620024832
+        }
+      },
+      "512": {
+        "documents": 16,
+        "forced_decode_tokens": 128,
+        "alternating_repeats_per_document": 2,
+        "mlp_profile_tokens_per_document": 1,
+        "dense": {
+          "prefill_ms_mean": 8.718302071094513,
+          "prefill_ms_median": 8.257023930549622,
+          "decode_ms_per_token_mean": 1.0092261955142021,
+          "decode_ms_per_token_median": 0.9982919991016388,
+          "warm_generation_equivalent_ms": 136.89002890139818,
+          "twelve_mlps_ms_per_token_mean": 0.6169700063765049,
+          "twelve_mlps_metric_status": "valid CUDA graph replay"
+        },
+        "sparse": {
+          "prefill_ms_mean": 10.327509045600891,
+          "prefill_ms_median": 10.061808109283447,
+          "decode_ms_per_token_mean": 0.7722817026078701,
+          "decode_ms_per_token_median": 0.7646260112524033,
+          "warm_generation_equivalent_ms": 108.4072852768004,
+          "twelve_mlps_ms_per_token_mean": 0.37384399957954884,
+          "twelve_mlps_metric_status": "valid CUDA graph replay including FP32 routing and packed-index selection"
+        },
+        "sparse_over_dense_decode_ratio_mean": 0.765216901744136,
+        "sparse_over_dense_decode_ratio_upper_one_sided_95": 0.7656326546545305,
+        "cold_generation_equivalent_ms": {
+          "dense": 168.91226490377448,
+          "sparse": 141.34532228624448
+        },
+        "requests_to_amortize_extra_sparse_graph_setup": 1,
+        "cuda_graph": {
+          "dense_full_setup_ms": 32.0222360023763,
+          "sparse_full_setup_ms": 32.93803700944409,
+          "dense_capture_only_ms": 8.06310898042284,
+          "sparse_capture_only_ms": 9.27591000800021,
+          "dense_session_allocated_bytes": 638035456,
+          "both_sessions_allocated_bytes": 662608896
+        }
+      },
+      "1024": {
+        "documents": 16,
+        "forced_decode_tokens": 128,
+        "alternating_repeats_per_document": 2,
+        "mlp_profile_tokens_per_document": 1,
+        "dense": {
+          "prefill_ms_mean": 14.934536039829254,
+          "prefill_ms_median": 14.646528005599976,
+          "decode_ms_per_token_mean": 1.1528972014784813,
+          "decode_ms_per_token_median": 1.1326760053634644,
+          "warm_generation_equivalent_ms": 161.35248062759638,
+          "twelve_mlps_ms_per_token_mean": 0.6751079969108105,
+          "twelve_mlps_metric_status": "valid CUDA graph replay"
+        },
+        "sparse": {
+          "prefill_ms_mean": 17.854980885982513,
+          "prefill_ms_median": 17.15071964263916,
+          "decode_ms_per_token_mean": 0.8978921491652727,
+          "decode_ms_per_token_median": 0.8826058059930801,
+          "warm_generation_equivalent_ms": 131.88728382997215,
+          "twelve_mlps_ms_per_token_mean": 0.4101659953594208,
+          "twelve_mlps_metric_status": "valid CUDA graph replay including FP32 routing and packed-index selection"
+        },
+        "sparse_over_dense_decode_ratio_mean": 0.7786948282626706,
+        "sparse_over_dense_decode_ratio_upper_one_sided_95": 0.7802372048162189,
+        "cold_generation_equivalent_ms": {
+          "dense": 182.25400363421068,
+          "sparse": 156.49851183011197
+        },
+        "requests_to_amortize_extra_sparse_graph_setup": 1,
+        "cuda_graph": {
+          "dense_full_setup_ms": 20.901523006614298,
+          "sparse_full_setup_ms": 24.611228000139818,
+          "dense_capture_only_ms": 6.033206998836249,
+          "sparse_capture_only_ms": 6.352307013003156,
+          "dense_session_allocated_bytes": 677355520,
+          "both_sessions_allocated_bytes": 715767296
+        }
+      }
+    },
+    "cuda_graph": {
+      "treatment": "one reusable context-sized graph per arm and context; static full-length KV attention in both arms"
+    },
+    "peak_allocated_bytes": 788276224,
+    "peak_reserved_bytes": 926941184,
+    "device_total_bytes": 17179344896
+  }
+}

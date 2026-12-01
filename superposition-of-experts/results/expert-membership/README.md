@@ -9,7 +9,7 @@ The analysis includes every intermediate neuron in all twelve layers. Each neuro
 | Learned 35% | 0 | 5.599609 | 14 | 1.976935 | 1.074 | 112 (0.114%) |
 | Static 25% | 0 | 4.000000 | 13 | 1.737047 | 1.006 | 1,052 (1.070%) |
 
-![Expert membership distribution](expert-membership-distribution.png)
+![Expert membership distribution](../../paper/figures/fig4_membership_distribution.png)
 
 The variance ratio compares each observed membership distribution with a Binomial(16, density) independent-mask reference. Values above one indicate a wider distribution with heavier low- and high-membership tails.
 

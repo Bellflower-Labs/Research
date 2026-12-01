@@ -3,14 +3,14 @@
 by Breeana Bellflower.
 
 All quantitative values are loaded directly from first-party raw JSON and CSV
-artifacts under d:\\nanochat-experts\\wide-cloud-results\\.
+artifacts under results/ (relative to the superposition-of-experts/ directory).
 
 Outputs (vector PDF with embedded TrueType Type 42 fonts + 300-DPI opaque PNG):
-  - d:\\nanochat-experts\\paper\\figures\\fig1_architecture.{pdf,png}
-  - d:\\nanochat-experts\\paper\\figures\\fig2_quality_speed_frontier.{pdf,png}
-  - d:\\nanochat-experts\\paper\\figures\\fig3_speed_breakdown.{pdf,png}
-  - d:\\nanochat-experts\\paper\\figures\\fig4_membership_distribution.{pdf,png}
-  - d:\\nanochat-experts\\paper\\figures\\fig5_route_shuffle.{pdf,png}
+  - paper/figures/fig1_architecture.{pdf,png}
+  - paper/figures/fig2_quality_speed_frontier.{pdf,png}
+  - paper/figures/fig3_speed_breakdown.{pdf,png}
+  - paper/figures/fig4_membership_distribution.{pdf,png}
+  - paper/figures/fig5_route_shuffle.{pdf,png}
 """
 
 from __future__ import annotations
@@ -31,10 +31,10 @@ import numpy as np
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-REPO_ROOT = Path(r"d:\nanochat-experts")
-RESULTS_DIR = REPO_ROOT / "wide-cloud-results"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+RESULTS_DIR = REPO_ROOT / "results" if (REPO_ROOT / "results").is_dir() else REPO_ROOT / "wide-cloud-results"
 MEMBERSHIP_DIR = RESULTS_DIR / "expert-membership"
-OUT_DIR = REPO_ROOT / "paper" / "figures"
+OUT_DIR = Path(__file__).resolve().parents[1] / "figures"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

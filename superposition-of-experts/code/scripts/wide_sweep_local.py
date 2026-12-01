@@ -16,7 +16,7 @@ from typing import Any, Sequence
 
 
 REPO = Path(__file__).resolve().parents[1]
-DATA_ROOT = Path("/mnt/d/nanochat-experts")
+DATA_ROOT = Path(".")
 DEFAULT_ROOT = DATA_ROOT / "wide-cloud-results"
 DEFAULT_BASELINE = DATA_ROOT / "wide-results"
 ALL_ARMS = ("dense", "soe", "soe15", "soe35", "static25")

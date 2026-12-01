@@ -787,7 +787,7 @@ def build_parser():
     prepare_parser.add_argument(
         "--replay",
         type=Path,
-        default=Path("/mnt/d/nanochat-experts/fineweb-followup/base/jan7_d12_replay.npy"),
+        default=Path("data/jan7_d12_replay.npy"),
     )
     prepare_parser.set_defaults(function=prepare)
 

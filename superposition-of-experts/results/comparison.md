@@ -35,6 +35,6 @@ All final model evaluations use update 16,512. QA accuracy columns are ARC-Chall
 
 ## Resume provenance
 
-Any local resume uses microbatch 4. Each update consumes the same 65,536 targets from `/mnt/d/nanochat-experts/fineweb-followup/base/jan7_d12_replay.npy`. Each selected local or mirrored resumable checkpoint was loaded with CPU mmap before use.
+Any local resume uses microbatch 4. Each update consumes the same 65,536 targets from `fineweb-followup/base/jan7_d12_replay.npy`. Each selected local or mirrored resumable checkpoint was loaded with CPU mmap before use.
 
 Machine-readable report: [comparison.json](comparison.json)

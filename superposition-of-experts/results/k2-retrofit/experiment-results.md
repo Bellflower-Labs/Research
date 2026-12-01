@@ -22,7 +22,7 @@ Both arms used the same frozen K2 checkpoint, tokenizer, BF16 backend, complete 
 | ARC-Challenge | 1,172 | 510 (43.5%) | 280 (23.9%) | -19.6 |
 | OpenBookQA | 500 | 170 (34.0%) | 123 (24.6%) | -9.4 |
 
-Raw accuracy also declined on every task. Six OpenBookQA question stems occurred verbatim after normalization in the router fit corpus. With those questions removed, normalized accuracy was 34.2% for stock and 24.3% for SoE on 494 examples. No normalized ARC stem matched. This check cannot establish absence of paraphrases or overlap with original K2 pretraining. [Scores, paired flips, and confidence intervals](choice-benchmark-results.json) · [Exact-stem overlap check](choice-overlap.json)
+Raw accuracy also declined on every task. Six OpenBookQA question stems occurred verbatim after normalization in the router fit corpus. With those questions removed, normalized accuracy was 34.2% for stock and 24.3% for SoE on 494 examples. No normalized ARC stem matched. This check cannot establish absence of paraphrases or overlap with original K2 pretraining. Source artifacts (local run archive): `choice-benchmark-results.json` (scores, paired flips, and confidence intervals) · `choice-overlap.json` (exact-stem overlap check).
 
 ## What the router learned
 
@@ -44,4 +44,4 @@ All 19,698 continuation tokens were timed. Total decode time divided by token co
 
 The frozen K2 release contains 5,058,255,360 parameters. The selected overlay contains 36 packed mask tables and 1,474,560 trained router weights. Fitting completed 2,130 updates on all 3,135 records, totaling 20,027,129 supervised tokens. The separate development and final splits contain 164 and 155 records. In a profile of all 113,957 source records, three had no target answer and were excluded. Selected records were kept whole. An activation-offload and recomputation fix allowed training to finish the 33,563-token record intact.
 
-[Plan](frozen-expert-plan.md) · [Data coverage and source revisions](data-report.json) · [Selected overlay](selected_overlay.pt) · [Final loss](final-loss.json) · [Router and oracle](router-vs-oracle.json) · [Exact-width control](router-global-control.json) · [Final timing](speed-final.json) · [Runtime environment](environment.txt)
+Source artifacts (local run archive): `frozen-expert-plan.md` · `data-report.json` · `selected_overlay.pt` · `final-loss.json` · `router-vs-oracle.json` · `router-global-control.json` · `speed-final.json` · `environment.txt`.
