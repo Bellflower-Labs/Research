@@ -1,6 +1,6 @@
 # Superposition of Experts: Training Overlapping Neuron Masks for Faster Decode
 
-**Breeana Bellflower** · November 2026
+**Breeana Bellflower** · December 2026
 
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](paper/superposition_of_experts.pdf)
 [![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-BellflowerLabs%2Fsuperposition--of--experts-ffcc00.svg)](https://huggingface.co/BellflowerLabs/superposition-of-experts)
@@ -75,7 +75,7 @@ See Appendix A.3 of [`paper/superposition_of_experts.md`](paper/superposition_of
   author = {Breeana Bellflower},
   title  = {Superposition of Experts: Training Overlapping Neuron Masks for Faster Decode},
   year   = {2026},
-  month  = nov,
+  month  = dec,
   url    = {https://github.com/Bellflower-Labs/Research/tree/main/superposition-of-experts},
   note   = {Model checkpoints: \url{https://huggingface.co/BellflowerLabs/superposition-of-experts}}
 }

@@ -1,7 +1,7 @@
 # Superposition of Experts: Training Overlapping Neuron Masks for Faster Decode
 
 **Breeana Bellflower**  
-November 2026
+December 2026
 
 ---
 
