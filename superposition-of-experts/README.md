@@ -2,6 +2,7 @@
 
 **Breeana Bellflower** · December 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729989.svg)](https://doi.org/10.5281/zenodo.24729989)
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](paper/superposition_of_experts.pdf)
 [![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-BellflowerLabs%2Fsuperposition--of--experts-ffcc00.svg)](https://huggingface.co/BellflowerLabs/superposition-of-experts)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
@@ -72,12 +73,14 @@ See Appendix A.3 of [`paper/superposition_of_experts.md`](paper/superposition_of
 
 ```bibtex
 @misc{bellflower2026soe,
-  author = {Breeana Bellflower},
-  title  = {Superposition of Experts: Training Overlapping Neuron Masks for Faster Decode},
-  year   = {2026},
-  month  = dec,
-  url    = {https://github.com/Bellflower-Labs/Research/tree/main/superposition-of-experts},
-  note   = {Model checkpoints: \url{https://huggingface.co/BellflowerLabs/superposition-of-experts}}
+  author    = {Breeana Bellflower},
+  title     = {Superposition of Experts: Training Overlapping Neuron Masks for Faster Decode},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24729989},
+  url       = {https://doi.org/10.5281/zenodo.24729989},
+  note      = {Code: \url{https://github.com/Bellflower-Labs/Research/tree/main/superposition-of-experts}; Model checkpoints: \url{https://huggingface.co/BellflowerLabs/superposition-of-experts}}
 }
 ```
 

@@ -6,6 +6,7 @@ authors:
   - family-names: "Bellflower"
     given-names: "Breeana"
 date-released: "2026-12-01"
+doi: "10.5281/zenodo.24729989"
 license: "MIT"
 repository-code: "https://github.com/Bellflower-Labs/Research"
 url: "https://github.com/Bellflower-Labs/Research/tree/main/superposition-of-experts"
